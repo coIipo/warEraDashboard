@@ -1,0 +1,24 @@
+body{
+ background:#121212;
+ color:#eee;
+ font-family:Arial;
+}
+
+.layout{
+ display:flex;
+ gap:40px;
+}
+
+.panel{
+ background:#1b1b1b;
+ padding:20px;
+}
+
+table{
+ border-collapse:collapse;
+}
+
+td,th{
+ border:1px solid #333;
+ padding:6px;
+}
